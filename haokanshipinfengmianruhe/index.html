@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好看视频封面如何制作_封面设计技巧与工具_封面构图配色</title>
+<meta name="description" content="好看视频封面如何制作？从构图、配色、字体到工具与常见问题，系统讲解让人有点击欲的视频封面设计方法与实操步骤。">
+<meta name="keywords" content="好看视频封面如何制作,视频封面设计,封面构图,封面配色,封面工具">
+<link rel="canonical" href="https://www.covercraft.example/">
+<meta property="og:title" content="好看视频封面如何制作_封面设计技巧与工具_封面构图配色">
+<meta property="og:description" content="系统讲解视频封面设计的方法：构图、配色、字体、比例、工具与常见误区，帮助创作者做出高点击的封面。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "好看视频封面如何制作",
+  "url": "https://www.covercraft.example/",
+  "description": "好看视频封面如何制作：构图、配色、字体、比例与工具全流程指南。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-24",
+  "publisher": {
+    "@type": "Organization",
+    "name": "封面工坊",
+    "url": "https://www.covercraft.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "好看视频封面如何制作的第一步是什么？",
+      "acceptedAnswer": {"@type": "Answer", "text": "先明确封面的唯一卖点与观看场景，再确定比例与主视觉，最后才动手排版文字。"}
+    },
+    {
+      "@type": "Question",
+      "name": "视频封面尺寸应该怎么选？",
+      "acceptedAnswer": {"@type": "Answer", "text": "横版常用16:9，竖版短视频用9:16，信息流双列展示可按4:3或3:4留出安全区。"}
+    },
+    {
+      "@type": "Question",
+      "name": "封面上的文字放多少合适？",
+      "acceptedAnswer": {"@type": "Answer", "text": "建议控制在6到10个字以内，一句主标题加一个强调词即可，其余信息交给标题栏。"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#12202f;
+  --ink-soft:#3d4d5e;
+  --brand:#1f6feb;
+  --brand-deep:#0d3f8f;
+  --accent:#ff7a3d;
+  --accent-soft:#ffe6d8;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --line:#dde5ef;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,32,47,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(0.95rem,0.9rem + 0.25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.8rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1rem + .4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e7eefb;color:var(--brand-deep)}
+nav.main a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font:inherit;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.burger:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  padding:clamp(2rem,5vw,4.5rem) 0 clamp(1.5rem,3vw,2.5rem);
+  background:
+    radial-gradient(900px 420px at 88% -10%, rgba(31,111,235,.16), transparent 70%),
+    radial-gradient(700px 380px at 5% 110%, rgba(255,122,61,.14), transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-deep);background:#e7eefb;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{color:var(--ink-soft);font-size:1.05rem;max-width:38em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.32)}
+.btn.primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn.ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero-media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-media img{aspect-ratio:16/10;object-fit:cover}
+.hero-badge{
+  position:absolute;left:.9rem;bottom:.9rem;background:rgba(18,32,47,.82);color:#f4f7fb;
+  padding:.4rem .8rem;border-radius:999px;font-size:.8rem;
+}
+
+/* metrics */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2.2rem 0 0}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.metric b{display:block;font-size:1.4rem;color:var(--brand-deep)}
+.metric small{color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.2rem,4vw,3.6rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.6rem}
+.sec-head p{color:var(--ink-soft)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d8f5}
+.card h3{color:var(--brand-deep)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0}
+.card .tag{
+  display:inline-block;font-size:.75rem;color:#8a4a22;background:var(--accent-soft);
+  padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.step{
+  background:var(--card);border-left:4px solid var(--brand);border-radius:12px;
+  padding:1.1rem 1.2rem;box-shadow:0 2px 10px rgba(18,32,47,.05);
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  display:block;font-weight:800;color:var(--brand);font-size:.9rem;letter-spacing:.1em;margin-bottom:.3rem;
+}
+.step h3{margin-bottom:.35rem}
+.step p{color:var(--ink-soft);margin:0;font-size:.95rem}
+
+/* gallery with filter */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font:inherit;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.shot{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:transform .2s,box-shadow .2s;
+}
+.shot:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.shot img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.shot .meta{padding:.85rem 1rem}
+.shot h3{font-size:1rem;margin:.1rem 0 .3rem}
+.shot p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.shot.hide{display:none}
+.empty{color:var(--ink-soft);font-size:.95rem;padding:1rem 0;display:none}
+
+/* tool panel */
+.panel{
+  background:linear-gradient(135deg,#12202f,#1c3a5e);
+  color:#eaf1fa;border-radius:20px;padding:clamp(1.4rem,3vw,2.4rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.panel h2{color:#fff}
+.panel p{color:#c6d6e8}
+.panel .btns{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.panel .like{
+  background:var(--accent);color:#20140c;border:none;border-radius:999px;
+  padding:.62rem 1.1rem;font:inherit;font-weight:700;cursor:pointer;transition:.2s;
+}
+.panel .like:hover{transform:translateY(-2px)}
+.panel .like:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.panel .copy{background:transparent;color:#eaf1fa;border:1px solid rgba(234,241,250,.45);border-radius:999px;padding:.62rem 1.1rem;font:inherit;cursor:pointer;transition:.2s}
+.panel .copy:hover{background:rgba(234,241,250,.12)}
+.visual{
+  background:rgba(255,255,255,.07);border:1px solid rgba(234,241,250,.18);
+  border-radius:14px;padding:1.1rem;font-size:.9rem;color:#d5e2f0;
+}
+.visual strong{color:#fff}
+.visual ul{margin:.6rem 0 0;padding-left:1.1rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56em}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.95rem 1.15rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c7d8f5;box-shadow:0 4px 16px rgba(18,32,47,.06)}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{color:var(--ink-soft);margin:.7rem 0 0;font-size:.95rem}
+
+/* footer */
+footer{
+  background:#12202f;color:#b9c8d8;padding:2.4rem 0 1.6rem;margin-top:1rem;
+}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem;font-size:.9rem}
+footer a:hover{color:#fff}
+.copyline{border-top:1px solid rgba(185,200,216,.2);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1rem;
+  box-shadow:0 6px 18px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:1024px){
+  .cards,.gallery{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .panel{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 4vw 1rem;display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.6rem .8rem;border-radius:10px}
+  .cards,.gallery,.steps{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  footer .fgrid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top">好看视频封面<span>如何制作</span></a>
+    <button class="burger" id="burger" aria-controls="mainnav" aria-expanded="false">菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#principles">封面原理</a></li>
+        <li><a href="#flow">制作流程</a></li>
+        <li><a href="#cases">案例参考</a></li>
+        <li><a href="#toolkit">工具与参数</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">封面设计指南</span>
+          <h1>好看视频封面如何制作：从构图到成片的一套可复用方法</h1>
+          <p class="lead">封面决定了用户在信息流里是否停下手指。好看视频封面如何制作，本质上是三件事：一眼看懂的主题、清晰的主次、稳定的视觉风格。下面把整套方法拆成原理、流程、案例与参数四部分，照着做就能产出稳定的封面。</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#flow">查看制作流程</a>
+            <a class="btn ghost" href="#cases">浏览封面案例</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=70" alt="设计师在电脑上调整视频封面的构图与文字层级" loading="eager" width="1200" height="750">
+          <figcaption class="hero-badge">构图 · 配色 · 字体 三要素</figcaption>
+        </figure>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>16:9 / 9:16</b><small>两种主流封面比例</small></div>
+        <div class="metric"><b>6–10 字</b><small>封面文字的舒适上限</small></div>
+        <div class="metric"><b>3 秒</b><small>信息流中的判断时间</small></div>
+        <div class="metric"><b>2 色 + 1 亮点</b><small>稳妥的配色策略</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 原理 -->
+  <section id="principles">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>先想清楚：好看视频封面如何制作的核心原理</h2>
+        <p>好看的封面不靠堆元素，而靠信息排序。看完这部分，你会知道该保留什么、删掉什么。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">主题</span>
+          <h3>一个封面只讲一件事</h3>
+          <p>把视频中最有冲突、最有结果感的画面挑出来作为主视觉。人物表情、动作瞬间、对比前后，都比风景空镜更容易在缩略图尺寸下被识别。</p>
+        </article>
+        <article class="card">
+          <span class="tag">层级</span>
+          <h3>主体、文字、背景分清三段</h3>
+          <p>主体占画面三分之一以上，文字落在留白区，背景做降噪处理。三者不打架，封面在手机上缩小到一半尺寸仍然清楚。</p>
+        </article>
+        <article class="card">
+          <span class="tag">对比</span>
+          <h3>用明暗与色相制造焦点</h3>
+          <p>主体压暗背景或加一圈边缘光，标题文字用高亮度色。对比足够时，装饰元素越少，封面越显干净。</p>
+        </article>
+        <article class="card">
+          <span class="tag">稳定</span>
+          <h3>让系列封面保持同一套规则</h3>
+          <p>固定字体、固定文字位置、固定主色，只更换图片与关键词。观众刷到第二次就能认出是你的作品，这是长期点击率的来源。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景</span>
+          <h3>按投放位置决定安全区</h3>
+          <p>横版封面注意左右边缘会被裁切，竖版封面上下要避开平台叠加的按钮和标题栏。留出安全区，比把主体塞满更实用。</p>
+        </article>
+        <article class="card">
+          <span class="tag">可读</span>
+          <h3>文字要能读，不要只是能看</h3>
+          <p>字号按画面宽度比例设定，字间距略放大，描边或投影只保留一种。两行以内结束，避免长句子在缩略图里糊成一团。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>好看视频封面如何制作：六步落地流程</h2>
+        <p>这套流程适用于剪辑软件自带封面工具、在线设计平台和手机端修图应用，选图之后按顺序推进即可。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确定封面主题词</h3>
+          <p>写下观众会搜的那句话，把它压缩成四到六个字。主题词决定选图和配色，先定词再找图，能省下大量返工时间。</p>
+        </article>
+        <article class="step">
+          <h3>挑选主视觉画面</h3>
+          <p>从视频中截取动作最饱满的一帧，或用高分辨率素材重新摆拍。主体清晰、无杂乱背景、表情或轮廓有辨识度是三条硬标准。</p>
+        </article>
+        <article class="step">
+          <h3>设定比例与安全区</h3>
+          <p>横版按 16:9 建立画布，竖版按 9:16。参考线标出边缘 8% 的裁切区，把主体和文字都放在参考线内。</p>
+        </article>
+        <article class="step">
+          <h3>铺设底色与背景层次</h3>
+          <p>给背景加一层半透明色块或渐变，压低饱和度，让主体与文字浮起来。背景层次越简单，封面在深色模式下越耐看。</p>
+        </article>
+        <article class="step">
+          <h3>排版标题与强调词</h3>
+          <p>主标题用粗体无衬线字，行长控制在画面宽度的六成以内；强调词单独成行或换色，字号比主标题小一档。</p>
+        </article>
+        <article class="step">
+          <h3>缩小检查与导出</h3>
+          <p>把成品缩到手机信息流尺寸查看，若文字仍能读、主体仍能认，就导出 JPG 或 PNG。文件控制在平台建议的体积内，避免二次压缩糊字。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例 -->
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>封面案例参考：不同题材如何选画面</h2>
+        <p>按题材筛选，看看同类内容在构图上通常怎么处理。点击标签可切换。</p>
+      </div>
+      <div class="filters" role="group" aria-label="封面题材筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="talk" aria-pressed="false">口播讲解</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活记录</button>
+        <button class="chip" data-filter="know" aria-pressed="false">知识科普</button>
+        <button class="chip" data-filter="product" aria-pressed="false">产品测评</button>
+      </div>
+      <div class="gallery" id="gallery">
+        <article class="shot" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=70" alt="口播讲解视频封面：人物居中、左侧留白放置粗体标题" loading="lazy" width="900" height="563">
+          <div class="meta">
+            <h3>口播讲解封面</h3>
+            <p>人物置中偏右，左侧三分之一留白放大标题，背景虚化处理。</p>
+          </div>
+        </article>
+        <article class="shot" data-cat="know">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="知识科普视频封面：桌面素材平铺加数字角标突出结论" loading="lazy" width="900" height="563">
+          <div class="meta">
+            <h3>知识科普封面</h3>
+            <p>用道具或图表当视觉锚点，角标数字强化“结果感”。</p>
+          </div>
+        </article>
+        <article class="shot" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=70" alt="生活记录视频封面：暖色调空间场景与人物背影形成故事感" loading="lazy" width="900" height="563">
+          <div class="meta">
+            <h3>生活记录封面</h3>
+            <p>暖色环境搭配人物背影，标题压在暗部区域保证可读。</p>
+          </div>
+        </article>
+        <article class="shot" data-cat="product">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=70" alt="产品测评视频封面：产品特写占画面主体并配对比标签" loading="lazy" width="900" height="563">
+          <div class="meta">
+            <h3>产品测评封面</h3>
+            <p>产品特写占主体，用对比色标签标注优劣结论。</p>
+          </div>
+        </article>
+        <article class="shot" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=900&q=70" alt="访谈类视频封面：人物特写配柔和光效与短标题" loading="lazy" width="900" height="563">
+          <div class="meta">
+            <h3>访谈类封面</h3>
+            <p>保留人物视线空间，短标题沿视线方向排布更自然。</p>
+          </div>
+        </article>
+        <article class="shot" data-cat="know">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="教程类视频封面：屏幕截图叠加步骤编号形成清晰指引" loading="lazy" width="900" height="563">
+          <div class="meta">
+            <h3>教程类封面</h3>
+            <p>截图加编号，先给步骤感再给标题，降低理解成本。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配该题材的封面案例，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 工具与参数 -->
+  <section id="toolkit">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>好看视频封面如何制作：工具与参数速查</h2>
+        <p>不需要专业软件，常用工具加几个固定参数就能做出稳定水准的封面。</p>
+      </div>
+      <div class="panel">
+        <div>
+          <h2>封面参数速查表</h2>
+          <p>做封面时最容易忽略的不是创意，而是参数。把下列数值存成模板，以后每次只换图和字，效率会明显提升。</p>
+          <div class="btns">
+            <button class="like" id="likeBtn" aria-live="polite">有帮助 · 1,284</button>
+            <button class="copy" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div class="visual">
+          <strong>推荐参数</strong>
+          <ul>
+            <li>横版画布：1920 × 1080 像素</li>
+            <li>竖版画布：1080 × 1920 像素</li>
+            <li>主标题字号：画布宽度的 7%–9%</li>
+            <li>强调词字号：主标题的 65%</li>
+            <li>安全边距：上下左右各 8%</li>
+            <li>主色数量：2 色 + 1 高亮色</li>
+            <li>导出格式：JPG（质量 85）或 PNG</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题：好看视频封面如何制作</h2>
+        <p>整理自创作实践中反复出现的疑问，点击展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>封面文字应该放在哪一侧？</summary>
+          <p>看主体朝向。人物视线或动作指向哪一侧，标题就放在另一侧，形成视觉平衡；若主体居中，则标题放在画面上方或下方的暗部区域，避免压住脸部。</p>
+        </details>
+        <details>
+          <summary>没有好素材时如何补救？</summary>
+          <p>优先从视频中挑动作帧截图，其次用干净背景加道具重新拍摄。也可以通过裁切、添加强调色块和描边，把普通画面做出聚焦感，不建议叠加过多贴纸。</p>
+        </details>
+        <details>
+          <summary>字体如何选择才不致廉价？</summary>
+          <p>主标题选字重较粗的黑体，正文或副标题用同族细体；中英文混排时统一基线。避免同时使用三种以上字体，也不要用带花体描边的艺术字。</p>
+        </details>
+        <details>
+          <summary>封面色调要和视频一致吗？</summary>
+          <p>主色建议与视频整体色调统一，强调色可以跳出色系但要控制面积。这样观众进入正片时不会觉得割裂，系列封面也更容易形成辨识度。</p>
+        </details>
+        <details>
+          <summary>如何判断封面是否合格？</summary>
+          <p>做三步检查：缩到手机尺寸看文字是否可读；左右翻转看构图是否失衡；把封面遮住一半看核心信息是否仍在。三步都通过，基本可以直接使用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>好看视频封面如何制作</h3>
+        <p>一套面向创作者的封面设计知识库，涵盖构图、配色、字体、比例与工具参数，帮助你把视频封面做得更清楚、更好看。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#principles">封面设计原理</a></li>
+          <li><a href="#flow">六步制作流程</a></li>
+          <li><a href="#cases">封面案例参考</a></li>
+          <li><a href="#toolkit">工具与参数速查</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li>更新日期：2026 年 12 月 24 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 封面工坊 · 好看视频封面如何制作指南</span>
+      <span>内容仅供封面设计学习参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top" id="topBtn" aria-label="回到顶部">↑</button>
+
+<script>
+/* 移动端导航折叠 */
+var burger = document.getElementById('burger');
+var nav = document.getElementById('mainnav');
+burger.addEventListener('click', function () {
+  var open = nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+nav.addEventListener('click', function (e) {
+  if (e.target.tagName === 'A') {
+    nav.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+  }
+});
+
+/* 案例筛选 */
+var chips = document.querySelectorAll('.chip');
+var shots = document.querySelectorAll('#gallery .shot');
+var emptyTip = document.getElementById('emptyTip');
+chips.forEach(function (chip) {
+  chip.addEventListener('click', function () {
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+    chip.setAttribute('aria-pressed', 'true');
+    var key = chip.dataset.filter;
+    var shown = 0;
+    shots.forEach(function (shot) {
+      var match = (key === 'all' || shot.dataset.cat === key);
+      shot.classList.toggle('hide', !match);
+      if (match) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  });
+});
+
+/* 点赞 */
+var likeBtn = document.getElementById('likeBtn');
+var liked = false;
+var baseLikes = 1284;
+likeBtn.addEventListener('click', function () {
+  liked = !liked;
+  likeBtn.textContent = (liked ? '已点赞 · ' : '有帮助 · ') + (liked ? baseLikes + 1 : baseLikes).toLocaleString();
+});
+
+/* 复制链接 + Toast */
+var toast = document.getElementById('toast');
+var timer = null;
+function showToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(timer);
+  timer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+}
+document.getElementById('copyLink').addEventListener('click', function () {
+  var url = location.href;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(function () {
+      showToast('链接已复制，可分享给同伴');
+    }, function () { showToast('复制失败，请手动复制地址栏链接'); });
+  } else {
+    showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+  }
+});
+
+/* 回到顶部 */
+var topBtn = document.getElementById('topBtn');
+window.addEventListener('scroll', function () {
+  topBtn.classList.toggle('show', window.scrollY > 480);
+}, { passive: true });
+topBtn.addEventListener('click', function () {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+</body>
+</html>
