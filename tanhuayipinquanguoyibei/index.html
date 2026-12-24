@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花一品全国_探花一品全国官网_高端国风茶饮品牌</title>
+<meta name="description" content="探花一品全国是主打国风原叶鲜奶茶与新中式茶点的连锁品牌，覆盖全国三十余城门店，坚持当日现制、原叶现萃、透明配方，提供加盟合作与门店查询服务。">
+<meta name="keywords" content="探花一品全国,探花一品全国官网,探花一品全国门店,探花一品全国加盟">
+<meta name="author" content="探花一品全国">
+<meta property="og:title" content="探花一品全国_探花一品全国官网_高端国风茶饮品牌">
+<meta property="og:description" content="探花一品全国坚持原叶现萃与当日记时的鲜制标准，门店遍及全国，欢迎到店品鉴或了解加盟合作。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.tanhuayipin.cn/">
+<style>
+:root{
+  --ink:#14212b;
+  --ink-soft:#3c4a57;
+  --tea:#12463f;
+  --tea-deep:#0b2f2a;
+  --gold:#c69a4b;
+  --gold-soft:#e8cf9c;
+  --paper:#f4f6f3;
+  --paper-2:#e9ede8;
+  --line:#cfd8d3;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(11,47,42,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.02em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,243,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.08em;
+  color:var(--tea-deep);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:8px;
+  background:linear-gradient(135deg,var(--tea),var(--gold));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;
+}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;align-items:center;
+}
+.nav-links a{
+  padding:.45rem .75rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--paper-2);color:var(--tea-deep);}
+.nav-cta{
+  background:var(--tea);color:#fff !important;padding:.5rem 1rem;border-radius:999px;
+}
+.nav-cta:hover{background:var(--tea-deep);}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:8px;padding:.4rem .6rem;font-size:1.1rem;color:var(--tea-deep);cursor:pointer;
+}
+
+/* ---------- 通用容器 ---------- */
+.container{max-width:1180px;margin:0 auto;padding:0 1.2rem;}
+section{padding:4rem 0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--gold);font-weight:700;margin-bottom:.7rem;
+}
+.section-title{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--tea-deep);}
+.section-lead{max-width:62ch;color:var(--ink-soft);}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  padding:0;position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0b2f2a 0%,#12463f 55%,#1a5b50 100%);
+  color:#eaf3f0;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:4.5rem 1.2rem 5rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,2.9rem);
+  color:#fff;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--gold-soft);}
+.hero p{color:#c7dcd7;max-width:52ch;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,background .2s,color .2s,border-color .2s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--gold);color:#1a1409;}
+.btn-primary:hover{background:var(--gold-soft);}
+.btn-ghost{background:transparent;color:#eaf3f0;border-color:rgba(234,243,240,.45);}
+.btn-ghost:hover{border-color:var(--gold-soft);color:var(--gold-soft);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(232,207,156,.28);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+  border-top:1px solid rgba(234,243,240,.18);padding-top:1.4rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--gold-soft);}
+.hero-stats span{font-size:.8rem;color:#9dbab4;letter-spacing:.06em;}
+
+/* ---------- 特色卡片 ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:2.2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--gold-soft);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.2rem 1.25rem 1.4rem;}
+.card h3{font-size:1.08rem;color:var(--tea-deep);margin-bottom:.4rem;}
+.card p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- 产品筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.8rem 0 1.4rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--gold);color:var(--tea-deep);}
+.chip.active{background:var(--tea);border-color:var(--tea);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.9rem;width:11rem;color:var(--ink);
+  font-family:inherit;
+}
+.search-box button{
+  border:none;background:var(--gold);color:#1a1409;font-weight:600;
+  border-radius:999px;padding:.4rem .9rem;cursor:pointer;font-size:.85rem;font-family:inherit;
+}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.product{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--gold-soft);}
+.product .tag{
+  align-self:flex-start;font-size:.72rem;letter-spacing:.1em;color:var(--tea);
+  background:var(--paper-2);padding:.18rem .6rem;border-radius:6px;margin-bottom:.7rem;
+}
+.product h3{font-size:1.05rem;margin-bottom:.35rem;color:var(--tea-deep);}
+.product .price{font-size:1.15rem;font-weight:700;color:var(--gold);margin:.3rem 0 .6rem;}
+.product p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+.product-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;border-top:1px dashed var(--line);padding-top:.8rem;}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  padding:.28rem .8rem;font-size:.83rem;color:var(--ink-soft);display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--gold);color:var(--tea-deep);}
+.like-btn.liked{background:#fdf3e3;border-color:var(--gold);color:#8a6412;}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* ---------- 全国版图 ---------- */
+.region-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start;margin-top:1.6rem;}
+.region-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;}
+.region-list li{
+  background:var(--white);border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;
+  font-size:.9rem;display:flex;justify-content:space-between;gap:.5rem;transition:border-color .2s,transform .2s;
+}
+.region-list li:hover{border-color:var(--gold);transform:translateX(3px);}
+.region-list li b{color:var(--tea-deep);}
+.region-list li span{color:var(--gold);font-size:.82rem;white-space:nowrap;}
+.map-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+
+/* ---------- 时间轴 ---------- */
+.timeline{border-left:2px solid var(--line);margin:1.8rem 0 0 0;padding-left:1.6rem;}
+.timeline li{position:relative;padding-bottom:1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-2.05rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 4px var(--paper);
+}
+.timeline h3{font-size:1rem;color:var(--tea-deep);margin-bottom:.3rem;}
+.timeline .year{font-size:.8rem;color:var(--gold);font-weight:700;letter-spacing:.08em;}
+.timeline p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- 评价 ---------- */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:2rem;}
+.quote{
+  background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold);
+  border-radius:var(--radius);padding:1.3rem;
+}
+.quote p{font-size:.93rem;color:var(--ink-soft);}
+.quote .who{font-size:.85rem;color:var(--tea-deep);font-weight:600;margin:0;}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:820px;margin:1.8rem auto 0;}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--tea-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--paper-2);}
+.faq-q .icon{color:var(--gold);font-size:1.15rem;transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:.4rem 0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* ---------- 加入我们 ---------- */
+.join{
+  background:linear-gradient(150deg,#0b2f2a,#155046);
+  color:#eaf3f0;border-radius:20px;
+  padding:2.6rem clamp(1.4rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.join h2{color:#fff;}
+.join p{color:#bcd4cf;}
+.join-form{background:rgba(255,255,255,.07);border:1px solid rgba(232,207,156,.3);border-radius:14px;padding:1.4rem;}
+.join-form label{display:block;font-size:.82rem;color:#cfe2de;margin-bottom:.35rem;}
+.join-form input,.join-form select{
+  width:100%;padding:.6rem .8rem;border-radius:8px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.95);color:var(--ink);font-size:.92rem;font-family:inherit;margin-bottom:.8rem;
+  outline:none;
+}
+.join-form input:focus,.join-form select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(198,154,75,.25);}
+.join-form button{width:100%;margin-top:.2rem;}
+.form-note{font-size:.78rem;color:#9dbab4;margin:.6rem 0 0;}
+
+/* ---------- 页脚 ---------- */
+.site-footer{
+  background:#0b2f2a;color:#a9c4bf;padding:3rem 0 1.6rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.footer-grid h4{color:#eaf3f0;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.06em;}
+.footer-grid a{display:block;font-size:.88rem;padding:.2rem 0;color:#a9c4bf;transition:color .2s;}
+.footer-grid a:hover{color:var(--gold-soft);}
+.footer-about p{font-size:.88rem;color:#93b0ab;max-width:34ch;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.8rem;color:#7f9c97;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+.footer-bottom a{color:#9dbab4;}
+
+/* ---------- 浮动控件 ---------- */
+.float-tools{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.55rem;z-index:70;}
+.tool-btn{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--white);
+  color:var(--tea-deep);cursor:pointer;font-size:1rem;display:grid;place-items:center;
+  box-shadow:0 6px 18px rgba(11,47,42,.16);transition:transform .2s,background .2s,color .2s;
+}
+.tool-btn:hover{transform:translateY(-3px);background:var(--tea);color:#fff;border-color:var(--tea);}
+.tool-btn.faved{background:#fdf3e3;border-color:var(--gold);color:#8a6412;}
+#backTop{opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;}
+#backTop.show{opacity:1;visibility:visible;}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--tea-deep);color:#eaf3f0;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:all .28s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);border:1px solid rgba(232,207,156,.35);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.4rem 1.2rem 3.8rem;}
+  .grid-3,.product-grid,.quote-grid{grid-template-columns:repeat(2,1fr);}
+  .region-wrap{grid-template-columns:1fr;}
+  .join{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  section{padding:2.8rem 0;}
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:var(--paper);
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:.6rem 1.2rem 1rem;gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .6rem;border-radius:8px;}
+  .nav-cta{text-align:center;margin-top:.4rem;}
+  .grid-3,.product-grid,.quote-grid{grid-template-columns:1fr;}
+  .region-list{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem;}
+  .hero-stats strong{font-size:1.15rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .float-tools{right:.7rem;bottom:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top"><span class="mark">探</span>探花一品全国</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#feature">品牌特色</a>
+      <a href="#menu">茶单品鉴</a>
+      <a href="#nation">全国门店</a>
+      <a href="#story">品牌历程</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#join">加盟咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">Since 2016 · China</span>
+        <h1>探花一品全国：<em>一杯原叶现萃</em>的新中式茶饮</h1>
+        <p>探花一品全国以古法焙茶与现代鲜制为根基，坚持原叶现萃、当日鲜制、透明配方。目前品牌已进入全国三十余座城市，门店超过六百家，把一座座带有书卷气的茶室街角，安放在城市的日常动线上。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#nation">查询附近门店</a>
+          <a class="btn btn-ghost" href="#menu">查看本季茶单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>620+</strong><span>全国门店</span></div>
+          <div><strong>33</strong><span>覆盖城市</span></div>
+          <div><strong>14 小时</strong><span>每日鲜制时长</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1200&q=70" alt="探花一品全国门店内现制的原叶鲜奶茶与茶具陈列" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="container">
+      <span class="eyebrow">Brand Standard</span>
+      <h2 class="section-title">为什么探花一品全国坚持“慢半拍”</h2>
+      <p class="section-lead">在追求出杯速度的行业里，探花一品全国把更多时间留给了茶叶。每一批原叶都要经过足时沸水闷泡与冰镇定香，出杯前的茶汤温度、奶基底复配比例都有明确记录，接受门店自检与总部抽检的双重核对。</p>
+
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="探花一品全国选用的大叶种原叶茶在竹筛上摊晾" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>原叶足时现萃</h3>
+            <p>茶坯当日拆封，六小时内用完。不同茶类匹配不同水温与闷泡时长，让茶多酚与香气物质充分释放，避免一味靠糖来压涩。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=70" alt="探花一品全国门店中冷藏保存的鲜牛乳基底" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>鲜奶当日开柜</h3>
+            <p>奶基底全程冷链、当日开柜、当日用完。门店后吧台设有温度看板，记录到店与开封时间，任何超时批次直接报废不再上架。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=70" alt="探花一品全国茶单上标注的配方与茶底信息" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>配方信息公开</h3>
+            <p>每一款茶单都会标注茶底品类、焙火程度、甜度区间与建议饮用温度，让顾客点单前就能判断这杯茶是否合自己的口味。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="container">
+      <span class="eyebrow">Seasonal Menu</span>
+      <h2 class="section-title">本季茶单：按风味筛选</h2>
+      <p class="section-lead">点击标签筛选心仪的风味方向，或直接搜索茶名。标注“人气”的款式为各城市门店共同上架的基础款，其余为区域限定与当季上新。</p>
+
+      <div class="filter-bar" role="toolbar" aria-label="茶单筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="classic">经典茶底</button>
+        <button class="chip" data-filter="fresh">鲜果轻茶</button>
+        <button class="chip" data-filter="roast">焙火厚醇</button>
+        <button class="chip" data-filter="season">当季上新</button>
+        <div class="search-box">
+          <input type="search" id="teaSearch" placeholder="搜索茶名，如“桂花”" aria-label="搜索茶名">
+          <button id="teaSearchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-cat="classic" data-name="探花一品·茉莉雪芽">
+          <span class="tag">人气 · 经典茶底</span>
+          <h3>探花一品·茉莉雪芽</h3>
+          <p class="price">￥18</p>
+          <p>七窨茉莉雪芽茶坯，茶汤清亮带白花香，搭配轻乳基底后仍能分辨出明显的茉莉尾韵，适合初次到店的顾客。</p>
+          <div class="product-foot">
+            <button class="like-btn" data-likes="428"><span>♥</span> <span class="num">428</span></button>
+            <span style="font-size:.8rem;color:#3c4a57">常驻款</span>
+          </div>
+        </article>
+
+        <article class="product" data-cat="roast" data-name="炭焙乌龙鲜奶茶">
+          <span class="tag">人气 · 焙火厚醇</span>
+          <h3>炭焙乌龙鲜奶茶</h3>
+          <p class="price">￥20</p>
+          <p>武夷乌龙经中火炭焙，坚果与焦糖香气突出，入口饱满，与之相配的鲜奶量刻意控制，避免盖过焙火层次。</p>
+          <div class="product-foot">
+            <button class="like-btn" data-likes="512"><span>♥</span> <span class="num">512</span></button>
+            <span style="font-size:.8rem;color:#3c4a57">常驻款</span>
+          </div>
+        </article>
+
+        <article class="product" data-cat="fresh" data-name="冷萃青提白芽">
+          <span class="tag">鲜果轻茶</span>
+          <h3>冷萃青提白芽</h3>
+          <p class="price">￥22</p>
+          <p>白牡丹冷萃八小时取底，加入当日现剥青提果肉，洁净的果酸与毫香交织，甜度可选至三分，适合午后轻负担饮用。</p>
+          <div class="product-foot">
+            <button class="like-btn" data-likes="376"><span>♥</span> <span class="num">376</span></button>
+            <span style="font-size:.8rem;color:#3c4a57">鲜果现制</span>
+          </div>
+        </article>
+
+        <article class="product" data-cat="classic" data-name="金桂龙井拿铁">
+          <span class="tag">经典茶底</span>
+          <h3>金桂龙井拿铁</h3>
+          <p class="price">￥21</p>
+          <p>明前龙井豆香为骨，撒入秋日金桂碎，出杯前静置三十秒让桂花香气上行，入口先是花香、后转豆香，收口干净。</p>
+          <div class="product-foot">
+            <button class="like-btn" data-likes="289"><span>♥</span> <span class="num">289</span></button>
+            <span style="font-size:.8rem;color:#3c4a57">季节茶底</span>
+          </div>
+        </article>
+
+        <article class="product" data-cat="roast" data-name="正山小种烤奶">
+          <span class="tag">焙火厚醇</span>
+          <h3>正山小种烤奶</h3>
+          <p class="price">￥23</p>
+          <p>桐木关小种经松烟煨制，茶汤带桂圆干香，与烤过的鲜奶同温，杯壁有一层薄薄奶皮，冷饮热饮皆宜。</p>
+          <div class="product-foot">
+            <button class="like-btn" data-likes="341"><span>♥</span> <span class="num">341</span></button>
+            <span style="font-size:.8rem;color:#3c4a57">区域限定</span>
+          </div>
+        </article>
+
+        <article class="product" data-cat="season" data-name="雪梨熟普暖饮">
+          <span class="tag">当季上新</span>
+          <h3>雪梨熟普暖饮</h3>
+          <p class="price">￥19</p>
+          <p>冬季限定。熟普七年陈化压饼拆散，与文火慢炖的雪梨同煮，汤色红浓，含在口中先甜后润，暖手暖胃。</p>
+          <div class="product-foot">
+            <button class="like-btn" data-likes="205"><span>♥</span> <span class="num">205</span></button>
+            <span style="font-size:.8rem;color:#3c4a57">冬季限定</span>
+          </div>
+        </article>
+
+        <article class="product" data-cat="fresh" data-name="蜜桃生普气泡">
+          <span class="tag">鲜果轻茶</span>
+          <h3>蜜桃生普气泡</h3>
+          <p class="price">￥22</p>
+          <p>生普快出汤保持茶性劲道，注入苏打起泡后与蜜桃果泥分层，建议搅拌前先啜一口上层的茶气。</p>
+          <div class="product-foot">
+            <button class="like-btn" data-likes="264"><span>♥</span> <span class="num">264</span></button>
+            <span style="font-size:.8rem;color:#3c4a57">鲜果现制</span>
+          </div>
+        </article>
+
+        <article class="product" data-cat="season" data-name="陈皮白毫暖冬版">
+          <span class="tag">当季上新</span>
+          <h3>陈皮白毫暖冬版</h3>
+          <p class="price">￥20</p>
+          <p>新会陈皮三年陈与福鼎白毫同煮，陈皮柑香压住白茶的清薄，杯口留一层温润蜜甜，适合室外行走时捧在手里。</p>
+          <div class="product-foot">
+            <button class="like-btn" data-likes="188"><span>♥</span> <span class="num">188</span></button>
+            <span style="font-size:.8rem;color:#3c4a57">冬季限定</span>
+          </div>
+        </article>
+
+        <article class="product" data-cat="classic" data-name="原叶纯茶·鸭屎香">
+          <span class="tag">经典茶底</span>
+          <h3>原叶纯茶·鸭屎香</h3>
+          <p class="price">￥15</p>
+          <p>零奶零果汁的纯粹选项。凤凰单丛高香批次，兰花香明显，回甘持久，可无限续热水直到香气走尽。</p>
+          <div class="product-foot">
+            <button class="like-btn" data-likes="310"><span>♥</span> <span class="num">310</span></button>
+            <span style="font-size:.8rem;color:#3c4a57">可续水</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="nation">
+    <div class="container">
+      <span class="eyebrow">Nationwide</span>
+      <h2 class="section-title">探花一品全国门店分布</h2>
+      <p class="section-lead">探花一品全国采用“一城一仓、三城中继”的冷链结构，华东、华南、华北各设一座常温与冷链双仓，确保原叶与鲜奶在城市之间快速周转。以下为品牌重点经营的城市群及代表性门店信息。</p>
+
+      <div class="region-wrap">
+        <div>
+          <h3 style="font-size:1.05rem;color:var(--tea-deep)">重点城市群</h3>
+          <ul class="region-list">
+            <li><b>上海 · 华东</b><span>58 家</span></li>
+            <li><b>杭州 · 华东</b><span>34 家</span></li>
+            <li><b>苏州 · 华东</b><span>27 家</span></li>
+            <li><b>南京 · 华东</b><span>31 家</span></li>
+            <li><b>广州 · 华南</b><span>46 家</span></li>
+            <li><b>深圳 · 华南</b><span>52 家</span></li>
+            <li><b>厦门 · 华南</b><span>19 家</span></li>
+            <li><b>北京 · 华北</b><span>44 家</span></li>
+            <li><b>天津 · 华北</b><span>16 家</span></li>
+            <li><b>成都 · 西南</b><span>38 家</span></li>
+            <li><b>重庆 · 西南</b><span>29 家</span></li>
+            <li><b>西安 · 西北</b><span>22 家</span></li>
+          </ul>
+        </div>
+        <figure class="map-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1470004914212-05527e49370b?auto=format&fit=crop&w=1000&q=70" alt="探花一品全国冷链仓储中心内的原叶茶与鲜奶周转区" width="1000" height="667" loading="lazy">
+        </figure>
+      </div>
+
+      <p style="margin-top:1.6rem;color:var(--ink-soft);font-size:.94rem">各城市门店以“社区店＋商圈店＋交通枢纽店”三类模型错位开设：社区店偏堂食与慢饮，商圈店偏外带效率，枢纽店则以浓缩动线与即取窗口为主。探花一品全国的门店选址均要求 300 米内无同品牌重店，避免内部客源分流。</p>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <span class="eyebrow">Our Story</span>
+      <h2 class="section-title">从一间茶室到全国版图</h2>
+      <p class="section-lead">探花一品全国的品牌底色来自一份手写茶单。创始人用三年时间在产区走访，把不同山头、不同焙火程度的样本编号记录，这份编号至今仍是品牌研发的底层框架。</p>
+
+      <ul class="timeline">
+        <li>
+          <span class="year">2016</span>
+          <h3>首店落成</h3>
+          <p>第一家探花一品全国门店以十八平方米的茶室形态开业，只卖六款原叶现萃茶，堂食位不足十个，却凭一份手写茶单留住第一批熟客。</p>
+        </li>
+        <li>
+          <span class="year">2019</span>
+          <h3>原叶供应体系定型</h3>
+          <p>与闽北、滇西多个产区建立直采合作，建立焙火批次留样制度。同年探花一品全国完成华东区域冷链仓建设，为跨省扩张提供基础。</p>
+        </li>
+        <li>
+          <span class="year">2022</span>
+          <h3>跨过十城</h3>
+          <p>品牌进入十个城市，门店模型分化为社区、商圈、枢纽三类。鲜奶与茶坯的到店时间被写入作业手册，每家门店每日核对温度记录。</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <h3>全国三十余城</h3>
+          <p>截至 2026 年底，探花一品全国覆盖三十三座城市、门店突破六百二十家，并上线会员积分与门店自提互通系统。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow">Voices</span>
+      <h2 class="section-title">来自城市街角的评价</h2>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“第一次在探花一品全国点到三分甜的原叶纯茶，居然真能喝出茶味，不是靠糖水撑起来的口感。后来就成了每周固定的一杯。”</p>
+          <p class="who">— 深圳 · 南山区门店顾客</p>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“店里的茶单写得很清楚，茶底和焙火程度都标了，对一个对咖啡因敏感的人来说太友好了，可以自己判断该不该点。”</p>
+          <p class="who">— 杭州 · 西湖区门店顾客</p>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“带孩子来买过几次，原叶纯茶那款可以续热水，坐在窗边慢慢喝，感觉有点像老茶馆，但价格是能接受的。”</p>
+          <p class="who">— 成都 · 武侯区门店顾客</p>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="section-title">关于探花一品全国的常见问题</h2>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花一品全国门店如何查询城市与地址？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可在本页导航的“全国门店”区域查看重点城市群，也可以拨打品牌客服热线查询所在城市的门店地址与营业时间。门店信息按季度更新，交通枢纽店的营业时间以站内公告为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">原叶现萃与普通茶粉冲调有什么区别？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>原叶现萃是整片茶叶在适宜水温下闷泡后取汤，茶汤带有完整的花果香气与回甘；冲调型产品通常使用萃取粉或浓缩液，风味统一但层次较少。探花一品全国全系茶底均采用原叶现萃工序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">甜度与冰量可以自行选择吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可以。探花一品全国提供无糖、三分、五分、七分与标准甜度五档，冰量分为去冰、少冰与正常冰三档。原叶纯茶系列建议选择无糖，能更完整地感受茶气。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">加盟探花一品全国需要什么条件？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>加盟需具备合规经营主体、可开展餐饮经营的门店物业以及持续经营意愿。品牌方会协助商圈评估、门店模型选择与人员培训，门店人员须通过原叶现萃与鲜奶管理两项考核后方可独立排班。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">茶单上的区域限定款为什么其他城市买不到？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>区域限定款多依赖当地就近产区的茶坯与鲜果批次，配送半径超过设定范围后风味衰减明显，因此只在对应城市群上架。品牌方会在每季度评估是否扩大限定款的供应范围。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="join">
+        <div>
+          <span class="eyebrow">Partner With Us</span>
+          <h2>与探花一品全国一起，开一间有人情味的茶室</h2>
+          <p>从商圈评估、门店模型选择到原叶现萃培训，品牌方提供完整支持。提交意向信息后，区域负责人将在两个工作日内与您联系，并就当地市场容量给出客观测算。</p>
+          <p style="font-size:.88rem;color:#9dbab4">当前开放合作区域：华东 · 华南 · 华北 · 西南 · 西北重点城市。</p>
+        </div>
+        <form class="join-form" id="joinForm" novalidate>
+          <label for="jname">称呼</label>
+          <input id="jname" name="name" type="text" placeholder="请输入您的称呼" autocomplete="name">
+          <label for="jcity">意向城市</label>
+          <input id="jcity" name="city" type="text" placeholder="如：苏州、合肥" autocomplete="address-level2">
+          <label for="jtype">门店类型</label>
+          <select id="jtype" name="type">
+            <option value="社区店">社区店</option>
+            <option value="商圈店">商圈店</option>
+            <option value="交通枢纽店">交通枢纽店</option>
+          </select>
+          <button class="btn btn-primary" type="submit">提交合作意向</button>
+          <p class="form-note">提交即表示同意品牌方就本次咨询与您联系。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>探花一品全国</h4>
+        <p>探花一品全国坚持原叶现萃与当日记时的鲜制标准，以新中式茶饮连接城市与产区的风土风味。</p>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <a href="#feature">品牌特色</a>
+        <a href="#story">品牌历程</a>
+        <a href="#menu">本季茶单</a>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <a href="#nation">全国门店</a>
+        <a href="#faq">常见问题</a>
+        <a href="#join">加盟咨询</a>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <a href="tel:4000001234">客服热线 400-000-1234</a>
+        <a href="mailto:service@tanhuayipin.cn">service@tanhuayipin.cn</a>
+        <a href="#top">返回页面顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 探花一品全国 · 保留所有权利</span>
+      <span>页面内容为品牌宣传信息，具体门店与服务以实际公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="tool-btn" id="favBtn" aria-label="收藏本页" title="收藏本页">☆</button>
+  <button class="tool-btn" id="shareBtn" aria-label="复制本页链接" title="复制本页链接">⧉</button>
+  <button class="tool-btn" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.tanhuayipin.cn/#org",
+      "name": "探花一品全国",
+      "alternateName": "探花一品全国官网",
+      "url": "https://www.tanhuayipin.cn/",
+      "description": "探花一品全国是主打原叶现萃与鲜奶现制的新中式茶饮连锁品牌，门店覆盖全国三十余座城市。",
+      "telephone": "400-000-1234",
+      "email": "service@tanhuayipin.cn",
+      "areaServed": "CN",
+      "foundingDate": "2016"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tanhuayipin.cn/#website",
+      "url": "https://www.tanhuayipin.cn/",
+      "name": "探花一品全国",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.tanhuayipin.cn/#org"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "探花一品全国门店如何查询城市与地址？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可在页面“全国门店”区域查看重点城市群，或拨打客服热线查询所在城市的门店地址与营业时间。"}
+        },
+        {
+          "@type": "Question",
+          "name": "原叶现萃与普通茶粉冲调有什么区别？",
+          "acceptedAnswer": {"@type": "Answer", "text": "原叶现萃是整片茶叶在适宜水温下闷泡后取汤，茶汤带有完整花果香气与回甘；探花一品全国全系茶底均采用原叶现萃工序。"}
+        },
+        {
+          "@type": "Question",
+          "name": "加盟探花一品全国需要什么条件？",
+          "acceptedAnswer": {"@type": "Answer", "text": "需具备合规经营主体、可开展餐饮经营的门店物业以及持续经营意愿，品牌方协助商圈评估、门店模型选择与人员培训。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 茶单筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var products = document.querySelectorAll('#productGrid .product');
+  var grid = document.getElementById('productGrid');
+  var currentFilter = 'all';
+  var searchInput = document.getElementById('teaSearch');
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(p){
+      var catMatch = (currentFilter === 'all') || (p.dataset.cat === currentFilter);
+      var nameMatch = !kw || p.dataset.name.toLowerCase().indexOf(kw) !== -1;
+      var show = catMatch && nameMatch;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var tip = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!tip){
+        tip = document.createElement('p');
+        tip.id = 'emptyTip';
+        tip.className = 'empty-tip';
+        grid.appendChild(tip);
+      }
+      tip.textContent = '没有找到匹配的茶款，换个关键词试试，或查看“全部”茶单。';
+      tip.style.display = '';
+    }else if(tip){
+      tip.style.display = 'none';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  document.getElementById('teaSearchBtn').addEventListener('click', function(){
+    applyFilters();
+    showToast(searchInput.value.trim() ? '已按“' + searchInput.value.trim() + '”筛选茶单' : '已显示全部茶单');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.dataset.likes, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+      }else{
+        btn.classList.add('liked');
+        n = n + 1;
+      }
+      btn.dataset.likes = n;
+      numEl.textContent = n;
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('faved');
+    favBtn.textContent = on ? '★' : '☆';
+    showToast(on ? '已收藏探花一品全国页面' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给好友');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可分享给好友'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 加盟表单 */
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('jname').value.trim();
+    var city = document.getElementById('jcity').value.trim();
+    if(!name || !city){
+      showToast('请填写称呼与意向城市后再提交');
+      return;
+    }
+    showToast('已收到您的意向，区域负责人将尽快与您联系');
+    joinForm.reset();
+  });
+})();
+</script>
+</body>
+</html>
